@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 4653548665392106327}
   - component: {fileID: 3525413148937049316}
   - component: {fileID: 5126333106806175669}
+  - component: {fileID: 5478033684420853356}
   m_Layer: 0
   m_Name: Dron
   m_TagString: Untagged
@@ -199,3 +200,27 @@ MonoBehaviour:
     _json: '{"nest":{"source":"Macro","macro":0,"embed":null}}'
     _objectReferences:
     - {fileID: 11400000, guid: 30fed568ae4be154081cf05dc33cfbe4, type: 2}
+--- !u!114 &5478033684420853356
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7728143905884095570}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed84a5b32992b2140a5584c6c2dfba09, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DronePathfindingAStar
+  target: {fileID: 0}
+  moveSpeed: 3.5
+  stopDistance: 0.6
+  pathUpdateInterval: 0.25
+  gridCenter: {x: 0, y: 0}
+  gridWorldSize: {x: 26, y: 16}
+  nodeRadius: 0.35
+  obstacleLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  showObstaclesGrid: 1
+  showCalculatedPath: 1
